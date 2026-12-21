@@ -1,0 +1,11 @@
+header {
+    background-color: #f3aa3e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+.RSS_Logo {
+    width: 400px;
+    height: auto;
+}
