@@ -17,6 +17,8 @@ body {
 }
 
 header {
+    position: sticky;
+    top: 0;
     background-color: var(--main-color);
     padding: 1rem;
 }
@@ -88,7 +90,7 @@ header nav {
     justify-content: center;
     align-items: center;
     list-style: none;
-    border-radius: 1rem;
+    margin: 2rem 0rem;
     color: var(--alternative-main-text-color);
     background-color: var(--alternative-background-color);
 }
@@ -106,4 +108,31 @@ header nav {
 
 .main_update_poster ul li img {
     border-radius: 1rem;
+}
+
+.Locomotive_style {
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 2rem;
+}
+
+.Rolling_stock {
+    grid-column: span 3;
+}
+
+.Locomotive_style li{
+    display: flex;
+    justify-content: center;
+    color: var(--alternative-main-text-color);
+    list-style: none;
+    margin: 1rem;
+    padding: 0rem 1rem;
+    background-color: var(--alternative-background-color);
+}
+
+.Locomotive_style li:hover {
+    color: var(--main-text-color);
+    background-color: var(--alternative-background-color-hover);
+    transition: color 0.5s ease;
+    transition: color 0.5s ease;
 }
