@@ -1,30 +1,109 @@
+:root {
+    --main-color: #f3aa3e;
+    --background-color: #121215;
+    --alternative-background-color: #0d0d0f;
+    --alternative-background-color-hover: #09090c;
+    --main-text-color: white; 
+    --alternative-main-text-color: #49494d;
+    --hover-text-color: rgb(209, 209, 209);
+    --main-font-style: 'Inter', sans-serif;
+
+}
+
+body {
+    font-family: var(--main-font-style);
+    background-color: var(--background-color);
+    color: var(--main-text-color);
+}
+
 header {
-    background-color: #f3aa3e;
-    padding: 2rem;
+    background-color: var(--main-color);
+    padding: 1rem;
 }
 header ul {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
-    align-items: center;
+    justify-content:space-between;
+    padding-left: rem;
+    padding-right: 1rem;
+    gap: 2rem;
     list-style: none; /*This removes the circles for each list item*/
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 500px) {
     header ul {
         flex-direction: column;
     }
 }
 
+.Navigation_buttons {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    font-size: 1.25rem;
+}
+
+.Navigation_buttons ul li {
+    outline-style: solid;
+    outline-offset: 0.25rem;
+    border-radius: 0.2rem;
+}
+
+header nav a {
+    font-family: var(--main-font-style);
+    color: var(--main-text-color);
+    text-decoration: none;
+}
+
+.Navigation_buttons ul li:hover{
+    outline-offset: 0.5rem;
+    transition: outline-offset 0.1s ease;
+    color: var(--hover-text-color);
+}
+
+header nav a:hover {
+    color:var(--hover-text-color);
+}
+
 header nav {
     display: flex;
     justify-content: center;
-    
     gap: 5rem;
 }
 
 .Logo {
     width: 200px;
     height: auto;
+}
+
+.main_page_intro {
+    display: flex;
+    justify-content: center;
+}
+
+.main_update_poster {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    border-radius: 1rem;
+    color: var(--alternative-main-text-color);
+    background-color: var(--alternative-background-color);
+}
+
+.main_update_poster:hover {
+    background-color: var(--alternative-background-color-hover);
+    color: var(--main-text-color);
+    transition: background-color 0.5s ease;
+    transition: color 0.5s ease;
+}
+
+.main_update_poster ul {
+    list-style: none;
+}
+
+.main_update_poster ul li img {
+    border-radius: 1rem;
 }
